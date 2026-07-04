@@ -1,0 +1,1242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manan Tandel — Electrical Engineer & AI Specialist</title>
+
+    <!-- SEO -->
+    <meta name="description" content="Manan Tandel is an Electrical Engineering student at LDCE specializing in AI, Computer Vision, IoT, Edge AI, and Embedded Systems. Hackathon winner, 2× intern.">
+    <meta name="keywords" content="Manan Tandel, Electrical Engineer, AI, Computer Vision, IoT, Embedded Systems, Edge AI, LDCE, NVIDIA Jetson, YOLOv8, TensorRT, DeepStream">
+    <meta name="author" content="Manan Tandel">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Manan Tandel — Electrical Engineer & AI Specialist">
+    <meta property="og:description" content="Building intelligent hardware at the intersection of AI and embedded systems. Hackathon winner · 2× intern · LDCE 2026.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="meee.png">
+    <meta property="og:url" content="https://manantandel.in/">
+    <meta property="og:locale" content="en_IN">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Manan Tandel — Electrical Engineer & AI Specialist">
+    <meta name="twitter:description" content="Building intelligent hardware at the intersection of AI and embedded systems.">
+    <meta name="twitter:image" content="meee.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════
+         LOADING SCREEN
+    ═══════════════════════════════════════════ -->
+    <div id="loader" aria-hidden="true" role="presentation">
+        <div class="loader-inner">
+            <span class="loader-initials">MT</span>
+            <div class="loader-bar-track">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor (desktop only) -->
+    <div id="cursor" aria-hidden="true">
+        <div class="cursor-dot"></div>
+        <div class="cursor-ring"></div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════
+         NAVIGATION
+    ═══════════════════════════════════════════ -->
+    <header id="navbar" role="banner">
+        <nav class="nav-container" aria-label="Main navigation">
+            <a href="#hero" class="nav-logo" aria-label="Manan Tandel — go to top">
+                <span>MT</span>
+            </a>
+
+            <ul class="nav-links" role="list">
+                <li><a href="#about"      class="nav-link">About</a></li>
+                <li><a href="#skills"     class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects"   class="nav-link">Projects</a></li>
+                <li><a href="#contact"    class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="https://drive.google.com/file/d/1qAkATXZyMM5oxOTs2NhkUhCTDqjzkhhB/view?usp=sharing"
+                   target="_blank" rel="noopener noreferrer"
+                   class="btn btn-outline btn-sm" aria-label="View resume on Google Drive">
+                    Resume
+                    <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+            </div>
+
+            <button id="menu-toggle" class="menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+            <ul role="list">
+                <li><a href="#about"      class="mobile-nav-link">About</a></li>
+                <li><a href="#skills"     class="mobile-nav-link">Skills</a></li>
+                <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+                <li><a href="#projects"   class="mobile-nav-link">Projects</a></li>
+                <li><a href="#contact"    class="mobile-nav-link">Contact</a></li>
+                <li>
+                    <a href="https://drive.google.com/file/d/1qAkATXZyMM5oxOTs2NhkUhCTDqjzkhhB/view?usp=sharing"
+                       target="_blank" rel="noopener noreferrer" class="mobile-nav-link mobile-nav-cta">
+                        View Resume ↗
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ═══════════════════════════════════════════
+         MAIN CONTENT
+    ═══════════════════════════════════════════ -->
+    <main id="main-content">
+
+        <!-- ─────────────────────────────────────
+             HERO
+        ───────────────────────────────────── -->
+        <section id="hero" class="hero" aria-label="Introduction">
+            <div class="hero-bg-grid"  aria-hidden="true"></div>
+            <div class="hero-bg-glow"  aria-hidden="true"></div>
+            <div class="hero-bg-noise" aria-hidden="true"></div>
+
+            <div class="hero-layout">
+
+                <!-- Left: text content -->
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        Open to internships &amp; full-time roles
+                    </div>
+
+                    <h1 class="hero-name">
+                        <span class="hero-name-line" aria-hidden="true">Manan</span>
+                        <span class="hero-name-line hero-name-accent">Tandel</span>
+                        <span class="visually-hidden">Manan Tandel</span>
+                    </h1>
+
+                    <div class="hero-role" aria-label="Role: Electrical Engineer specializing in AI Systems, Computer Vision, Edge AI, IoT, Embedded Systems">
+                        <span class="hero-role-prefix">Electrical Engineer /&nbsp;</span>
+                        <div class="hero-role-cycle" aria-live="polite">
+                            <span class="cycle-item">AI Systems</span>
+                            <span class="cycle-item">Computer Vision</span>
+                            <span class="cycle-item">Edge AI</span>
+                            <span class="cycle-item">IoT</span>
+                            <span class="cycle-item">Embedded Systems</span>
+                        </div>
+                    </div>
+
+                    <p class="hero-description">
+                        Building intelligent hardware at the intersection of AI and embedded systems —
+                        from LSTM-CNN wearables to YOLOv8 edge deployments on NVIDIA Jetson.
+                    </p>
+
+                    <div class="hero-stats" aria-label="Key statistics">
+                        <div class="hero-stat">
+                            <span class="hero-stat-number" data-target="2">0</span>
+                            <span class="hero-stat-label">Hackathon<br>Wins</span>
+                        </div>
+                        <div class="hero-stat-divider" aria-hidden="true"></div>
+                        <div class="hero-stat">
+                            <span class="hero-stat-number" data-target="2">0</span>
+                            <span class="hero-stat-label">Industry<br>Internships</span>
+                        </div>
+                        <div class="hero-stat-divider" aria-hidden="true"></div>
+                        <div class="hero-stat">
+                            <span class="hero-stat-number" data-target="7">0</span><span class="hero-stat-plus">+</span>
+                            <span class="hero-stat-label">Technical<br>Projects</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary btn-lg">
+                            View My Work
+                            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                        </a>
+                        <a href="#contact" class="btn btn-ghost btn-lg">Get In Touch</a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="mailto:tandelmanan133@gmail.com" class="hero-social-link" aria-label="Email Manan">
+                            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/manan1010/" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="LinkedIn profile">
+                            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right: image -->
+                <div class="hero-image-wrapper" aria-hidden="true">
+                    <div class="hero-image-frame">
+                        <img src="meee.png"
+                             alt="Manan Tandel — Electrical Engineer"
+                             class="hero-image"
+                             width="380" height="475"
+                             loading="eager"
+                             fetchpriority="high"
+                             onerror="this.onerror=null;this.src='https://placehold.co/380x475/111/f59e0b?text=MT';">
+                        <div class="hero-image-glow" aria-hidden="true"></div>
+                    </div>
+
+                    <div class="float-card float-card-tl">
+                        <span class="float-card-icon">🏆</span>
+                        <div>
+                            <div class="float-card-title">Hackathon Winner</div>
+                            <div class="float-card-sub">Smart Gujarat 2025</div>
+                        </div>
+                    </div>
+
+                    <div class="float-card float-card-br">
+                        <span class="float-card-icon">⚡</span>
+                        <div>
+                            <div class="float-card-title">20ms/frame</div>
+                            <div class="float-card-sub">YOLOv8 on Jetson Nano</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#about" class="scroll-cue" aria-label="Scroll down to About section">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+                <span>scroll</span>
+            </a>
+        </section>
+
+        <!-- ─────────────────────────────────────
+             ABOUT
+        ───────────────────────────────────── -->
+        <section id="about" class="section" aria-label="About Me">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-label">01 · About</span>
+                    <h2 class="section-title">Hello, I'm Manan!</h2>
+                </header>
+
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p class="about-para">
+                            I'm a passionate <strong>Electrical Engineering student</strong> at L.D. College of Engineering
+                            with a zeal for technology and innovation. I specialize in building
+                            <strong>AI-powered embedded systems</strong> that bridge the gap between cutting-edge
+                            research and real-world hardware.
+                        </p>
+                        <p class="about-para">
+                            From training LSTM-CNN models achieving <strong>97.8% fall-detection accuracy</strong>
+                            to deploying YOLOv8 on an NVIDIA Jetson Nano at ~20 ms/frame via TensorRT, I thrive at the
+                            intersection of machine learning, computer vision, and embedded hardware. As head of
+                            Prakalpa LDCE, I led 30 engineers to win the Smart Gujarat Hackathon.
+                        </p>
+
+                        <dl class="about-details">
+                            <div class="about-detail-row">
+                                <dt>Degree</dt>
+                                <dd>B.E. Electrical Engineering + Minors in Electric Vehicles</dd>
+                            </div>
+                            <div class="about-detail-row">
+                                <dt>College</dt>
+                                <dd>L.D. College of Engineering, Ahmedabad</dd>
+                            </div>
+                            <div class="about-detail-row">
+                                <dt>Graduating</dt>
+                                <dd>2026</dd>
+                            </div>
+                            <div class="about-detail-row">
+                                <dt>Location</dt>
+                                <dd>Ahmedabad, Gujarat, India</dd>
+                            </div>
+                        </dl>
+
+                        <div class="about-actions">
+                            <a href="https://drive.google.com/file/d/1qAkATXZyMM5oxOTs2NhkUhCTDqjzkhhB/view?usp=sharing"
+                               target="_blank" rel="noopener noreferrer"
+                               class="btn btn-primary">
+                                Download Resume
+                                <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                            </a>
+                            <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+                        </div>
+                    </div>
+
+                    <div class="about-visual">
+                        <div class="about-photo-frame">
+                            <img src="meee.png" alt="Manan Tandel" class="about-photo"
+                                 width="400" height="500" loading="lazy"
+                                 onerror="this.onerror=null;this.src='https://placehold.co/400x500/111/f59e0b?text=MT';">
+                            <div class="about-photo-accent" aria-hidden="true"></div>
+                        </div>
+
+                        <div class="about-mini-stats">
+                            <div class="mini-stat">
+                                <span class="mini-stat-number">97.8%</span>
+                                <span class="mini-stat-label">Fall Detection Accuracy</span>
+                            </div>
+                            <div class="mini-stat">
+                                <span class="mini-stat-number">40%</span>
+                                <span class="mini-stat-label">Faster Inference</span>
+                            </div>
+                            <div class="mini-stat">
+                                <span class="mini-stat-number">60%</span>
+                                <span class="mini-stat-label">Energy Reduction</span>
+                            </div>
+                            <div class="mini-stat">
+                                <span class="mini-stat-number">30+</span>
+                                <span class="mini-stat-label">Team Members Led</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ─────────────────────────────────────
+             SKILLS
+        ───────────────────────────────────── -->
+        <section id="skills" class="section section-alt" aria-label="Technical Skills">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-label">02 · Skills</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <p class="section-subtitle">A curated stack refined through real projects and internships</p>
+                </header>
+
+                <div class="skills-grid">
+                    <div class="skill-card" data-category="ai">
+                        <div class="skill-card-header">
+                            <span class="skill-card-icon" aria-hidden="true">🧠</span>
+                            <h3 class="skill-card-title">AI &amp; Machine Learning</h3>
+                        </div>
+                        <ul class="skill-tags" role="list" aria-label="AI and Machine Learning skills">
+                            <li class="skill-tag skill-tag-ai">Python</li>
+                            <li class="skill-tag skill-tag-ai">TensorFlow</li>
+                            <li class="skill-tag skill-tag-ai">LSTM-CNN</li>
+                            <li class="skill-tag skill-tag-ai">YOLOv8</li>
+                            <li class="skill-tag skill-tag-ai">OpenCV</li>
+                            <li class="skill-tag skill-tag-ai">DeepSORT</li>
+                            <li class="skill-tag skill-tag-ai">ARIMA / SARIMA</li>
+                            <li class="skill-tag skill-tag-ai">Scikit-learn</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card" data-category="embedded">
+                        <div class="skill-card-header">
+                            <span class="skill-card-icon" aria-hidden="true">⚡</span>
+                            <h3 class="skill-card-title">Embedded &amp; IoT</h3>
+                        </div>
+                        <ul class="skill-tags" role="list" aria-label="Embedded and IoT skills">
+                            <li class="skill-tag skill-tag-embedded">C / C++</li>
+                            <li class="skill-tag skill-tag-embedded">ESP32</li>
+                            <li class="skill-tag skill-tag-embedded">Arduino</li>
+                            <li class="skill-tag skill-tag-embedded">NodeMCU</li>
+                            <li class="skill-tag skill-tag-embedded">ATmega328P</li>
+                            <li class="skill-tag skill-tag-embedded">MQTT</li>
+                            <li class="skill-tag skill-tag-embedded">Blynk</li>
+                            <li class="skill-tag skill-tag-embedded">MATLAB</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card" data-category="edge">
+                        <div class="skill-card-header">
+                            <span class="skill-card-icon" aria-hidden="true">🚀</span>
+                            <h3 class="skill-card-title">Edge AI &amp; Hardware</h3>
+                        </div>
+                        <ul class="skill-tags" role="list" aria-label="Edge AI and Hardware skills">
+                            <li class="skill-tag skill-tag-edge">NVIDIA Jetson Nano</li>
+                            <li class="skill-tag skill-tag-edge">TensorRT</li>
+                            <li class="skill-tag skill-tag-edge">DeepStream SDK</li>
+                            <li class="skill-tag skill-tag-edge">Raspberry Pi</li>
+                            <li class="skill-tag skill-tag-edge">FP16 / INT8</li>
+                            <li class="skill-tag skill-tag-edge">DLA Accelerators</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card" data-category="tools">
+                        <div class="skill-card-header">
+                            <span class="skill-card-icon" aria-hidden="true">🛠️</span>
+                            <h3 class="skill-card-title">Tools &amp; Platforms</h3>
+                        </div>
+                        <ul class="skill-tags" role="list" aria-label="Tools and Platforms">
+                            <li class="skill-tag skill-tag-tools">Git / GitHub</li>
+                            <li class="skill-tag skill-tag-tools">Linux</li>
+                            <li class="skill-tag skill-tag-tools">Flutter / Dart</li>
+                            <li class="skill-tag skill-tag-tools">SQL</li>
+                            <li class="skill-tag skill-tag-tools">HTML / CSS / JS</li>
+                            <li class="skill-tag skill-tag-tools">Figma</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card" data-category="soft">
+                        <div class="skill-card-header">
+                            <span class="skill-card-icon" aria-hidden="true">👥</span>
+                            <h3 class="skill-card-title">Leadership</h3>
+                        </div>
+                        <ul class="skill-tags" role="list" aria-label="Leadership skills">
+                            <li class="skill-tag skill-tag-soft">Team Leadership (30+)</li>
+                            <li class="skill-tag skill-tag-soft">Project Management</li>
+                            <li class="skill-tag skill-tag-soft">Technical Presentations</li>
+                            <li class="skill-tag skill-tag-soft">Mentorship</li>
+                            <li class="skill-tag skill-tag-soft">Workshop Facilitation</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card" data-category="lang">
+                        <div class="skill-card-header">
+                            <span class="skill-card-icon" aria-hidden="true">🌐</span>
+                            <h3 class="skill-card-title">Languages</h3>
+                        </div>
+                        <ul class="skill-tags" role="list" aria-label="Spoken languages">
+                            <li class="skill-tag skill-tag-lang">English (Professional)</li>
+                            <li class="skill-tag skill-tag-lang">Gujarati (Native)</li>
+                            <li class="skill-tag skill-tag-lang">Hindi (Fluent)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ─────────────────────────────────────
+             EXPERIENCE
+        ───────────────────────────────────── -->
+        <section id="experience" class="section" aria-label="Work Experience">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-label">03 · Experience</span>
+                    <h2 class="section-title">Where I've Worked</h2>
+                </header>
+
+                <div class="timeline">
+
+                    <article class="timeline-card" aria-label="Internship at Sah Astitva">
+                        <div class="timeline-meta">
+                            <time class="timeline-date" datetime="2025">2025 – Present</time>
+                            <span class="timeline-type">Internship</span>
+                        </div>
+                        <div class="timeline-body">
+                            <div class="timeline-header">
+                                <h3 class="timeline-title">Software &amp; IoT Engineer</h3>
+                                <span class="timeline-company">Sah Astitva</span>
+                            </div>
+                            <p class="timeline-desc">
+                                Led development of an on-field crop health monitoring system using IoT. Integrated NDVI, soil moisture,
+                                and temperature sensors with an ESP32 microcontroller. Built a real-time data pipeline to the Blynk
+                                platform enabling remote monitoring and automated farmer alerts —
+                                contributing to a <strong>15% improvement in crop management efficiency</strong> during field trials.
+                            </p>
+                            <ul class="timeline-tags" role="list" aria-label="Technologies used">
+                                <li class="exp-tag">ESP32</li>
+                                <li class="exp-tag">NDVI Sensor</li>
+                                <li class="exp-tag">Blynk</li>
+                                <li class="exp-tag">IoT</li>
+                                <li class="exp-tag">Python</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="timeline-card" aria-label="Internship at The Elite Pro">
+                        <div class="timeline-meta">
+                            <time class="timeline-date" datetime="2025">2025</time>
+                            <span class="timeline-type">Internship · ₹10,000 Stipend</span>
+                        </div>
+                        <div class="timeline-body">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="timeline-title">Edge AI Intern</h3>
+                                    <span class="timeline-company">The Elite Pro</span>
+                                </div>
+                                <a href="https://www.theelitepro.in/" target="_blank" rel="noopener noreferrer"
+                                   class="company-logo-link" aria-label="Visit The Elite Pro website">
+                                    <img src="elite_pro_logo.png" alt="The Elite Pro" class="company-logo"
+                                         width="80" height="30" loading="lazy">
+                                </a>
+                            </div>
+                            <p class="timeline-desc">
+                                Implemented real-time object detection and face swapping on an <strong>NVIDIA Jetson Nano</strong>
+                                using the DeepStream SDK. Optimised YOLOv4/v8 models with <strong>TensorRT</strong> across
+                                FP32, FP16, and INT8 precision modes, achieving a
+                                <strong>40% inference speed increase</strong> while maintaining 92% accuracy. Ingested live
+                                RTSP streams end-to-end and leveraged Deep Learning Accelerators (DLA) for minimum latency.
+                            </p>
+                            <ul class="timeline-tags" role="list" aria-label="Technologies used">
+                                <li class="exp-tag">NVIDIA Jetson Nano</li>
+                                <li class="exp-tag">TensorRT</li>
+                                <li class="exp-tag">DeepStream SDK</li>
+                                <li class="exp-tag">YOLOv8</li>
+                                <li class="exp-tag">FP16 / INT8</li>
+                                <li class="exp-tag">Edge AI</li>
+                            </ul>
+                            <div class="timeline-links">
+                                <a href="https://www.linkedin.com/posts/manan1010_electricalengineering-ldce-aionedge-activity-7326948354477723649-pOG-?utm_source=share&utm_medium=member_desktop"
+                                   target="_blank" rel="noopener noreferrer" class="timeline-link">
+                                    <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                                    View on LinkedIn
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="timeline-card" aria-label="Prakalpa LDCE Club Head">
+                        <div class="timeline-meta">
+                            <time class="timeline-date" datetime="2024">2024 – 2025</time>
+                            <span class="timeline-type">Leadership</span>
+                        </div>
+                        <div class="timeline-body">
+                            <div class="timeline-header">
+                                <div>
+                                    <h3 class="timeline-title">Club Head — Prakalpa LDCE</h3>
+                                    <span class="timeline-company">L.D. College of Engineering</span>
+                                </div>
+                                <div class="org-social-links">
+                                    <a href="https://www.linkedin.com/company/prakalpa-ldce/" target="_blank" rel="noopener noreferrer" aria-label="Prakalpa LinkedIn">
+                                        <img src="linkedin_icon.svg" alt="" aria-hidden="true" width="20" height="20" loading="lazy">
+                                    </a>
+                                    <a href="https://www.instagram.com/ldce_prakalpa/" target="_blank" rel="noopener noreferrer" aria-label="Prakalpa Instagram">
+                                        <img src="insta_logo.png" alt="" aria-hidden="true" width="20" height="20" loading="lazy">
+                                    </a>
+                                </div>
+                            </div>
+                            <p class="timeline-desc">
+                                Led LDCE's premier project-based club with a team of <strong>30 students</strong> across
+                                <strong>10+ technical projects</strong>. Organised workshops on IoT, Embedded Systems, and AI —
+                                growing active membership by <strong>50%</strong>. Led the team to win the
+                                <strong>Smart Gujarat Hackathon 2025</strong>.
+                            </p>
+                            <ul class="timeline-tags" role="list" aria-label="Areas covered">
+                                <li class="exp-tag">Leadership</li>
+                                <li class="exp-tag">Project Management</li>
+                                <li class="exp-tag">Workshop Organisation</li>
+                                <li class="exp-tag">IoT</li>
+                                <li class="exp-tag">AI</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ─────────────────────────────────────
+             PROJECTS
+        ───────────────────────────────────── -->
+        <section id="projects" class="section section-alt" aria-label="Featured Projects">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-label">04 · Projects</span>
+                    <h2 class="section-title">Featured Work</h2>
+                    <p class="section-subtitle">From edge AI deployments to smart city infrastructure</p>
+                </header>
+
+                <div class="projects-grid">
+
+                    <!-- Project 1 — featured full-width -->
+                    <article class="project-card project-card-featured" aria-label="AI-Powered Smart Street Light">
+                        <div class="project-image-wrap">
+                            <img src="manan6.jpeg" alt="YOLOv8 Smart Street Light — object detection visualization"
+                                 class="project-image" width="900" height="500" loading="lazy">
+                            <div class="project-overlay">
+                                <button class="btn btn-sm btn-white open-modal" data-modal="modal-yolo" aria-label="View details for AI Street Light project">
+                                    View Details
+                                </button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-badges">
+                                <span class="badge badge-ai">Computer Vision</span>
+                                <span class="badge badge-win">🏆 Hackathon Winner</span>
+                            </div>
+                            <h3 class="project-title">AI-Powered Smart Street Light with YOLOv8</h3>
+                            <p class="project-desc">
+                                Real-time vehicle detection and anomaly analysis at ~20 ms/frame using YOLOv8-Nano + DeepSORT
+                                on M1 GPU. 4-point homography for speed estimation; collision detection at deceleration > 6 m/s².
+                                JSON serial protocol bridges host AI to Arduino for event-driven street light control.
+                            </p>
+                            <ul class="tech-tags" role="list" aria-label="Technologies">
+                                <li class="tech-tag">YOLOv8-Nano</li>
+                                <li class="tech-tag">DeepSORT</li>
+                                <li class="tech-tag">Python</li>
+                                <li class="tech-tag">OpenCV</li>
+                                <li class="tech-tag">Arduino</li>
+                                <li class="tech-tag">macOS M1</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://www.linkedin.com/posts/manan1010_ai-machinelearning-smartcities-activity-7325570854711443456-6nXO?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD_qOxkBS67Q9b54jtJ-hxB97DuCIUrSJ5A"
+                                   target="_blank" rel="noopener noreferrer" class="project-link">
+                                    <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                                    LinkedIn
+                                </a>
+                                <a href="https://youtu.be/eUqDdE25pxg?feature=shared"
+                                   target="_blank" rel="noopener noreferrer" class="project-link">
+                                    <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                                    Watch Demo
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card" aria-label="Edge AI Internship at TheElitePro">
+                        <div class="project-image-wrap">
+                            <img src="1746880614332.jpeg" alt="NVIDIA Jetson Nano edge AI deployment"
+                                 class="project-image" width="600" height="380" loading="lazy">
+                            <div class="project-overlay">
+                                <button class="btn btn-sm btn-white open-modal" data-modal="modal-internship" aria-label="View internship details">View Details</button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-badges">
+                                <span class="badge badge-edge">Edge AI</span>
+                                <span class="badge">₹10K Stipend</span>
+                            </div>
+                            <h3 class="project-title">Edge AI on NVIDIA Jetson Nano</h3>
+                            <p class="project-desc">
+                                Deployed YOLOv4/v8 + ReSwapper via DeepStream SDK. TensorRT optimisation boosted inference
+                                by 40% at 92% accuracy. Worked across FP32, FP16, INT8 and DLA accelerators.
+                            </p>
+                            <ul class="tech-tags" role="list" aria-label="Technologies">
+                                <li class="tech-tag">TensorRT</li>
+                                <li class="tech-tag">DeepStream</li>
+                                <li class="tech-tag">NVIDIA Jetson</li>
+                                <li class="tech-tag">YOLOv8</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card" aria-label="AI Fall Prevention Wearable">
+                        <div class="project-image-wrap">
+                            <img src="1731617360285.jpeg" alt="AI fall-prevention wearable prototype"
+                                 class="project-image" width="600" height="380" loading="lazy">
+                            <div class="project-overlay">
+                                <button class="btn btn-sm btn-white open-modal" data-modal="modal-wearable" aria-label="View wearable project details">View Details</button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-badges">
+                                <span class="badge badge-ai">AI / ML</span>
+                                <span class="badge badge-win">2nd Place — SIH</span>
+                            </div>
+                            <h3 class="project-title">AI Fall Prevention Wearable</h3>
+                            <p class="project-desc">
+                                LSTM-CNN achieving 97.8% accuracy on 100K+ IMU data rows.
+                                Flutter app + GSM emergency alerts. Built for Smart India Hackathon 2024.
+                            </p>
+                            <ul class="tech-tags" role="list" aria-label="Technologies">
+                                <li class="tech-tag">LSTM-CNN</li>
+                                <li class="tech-tag">MPU-6050</li>
+                                <li class="tech-tag">ESP32</li>
+                                <li class="tech-tag">Flutter</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-card" aria-label="IoT Smart Street Light Module">
+                        <div class="project-image-wrap">
+                            <img src="STREET.jpg" alt="IoT smart street light hardware module"
+                                 class="project-image" width="600" height="380" loading="lazy">
+                            <div class="project-overlay">
+                                <button class="btn btn-sm btn-white open-modal" data-modal="modal-streetlight" aria-label="View IoT street light details">View Details</button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-badges">
+                                <span class="badge badge-iot">Smart City / IoT</span>
+                            </div>
+                            <h3 class="project-title">IoT Smart Street Light Module</h3>
+                            <p class="project-desc">
+                                Adaptive illumination saves up to 60% energy. GPS-tagged SOS within 5 s.
+                                Predictive maintenance cuts downtime by 75%.
+                            </p>
+                            <ul class="tech-tags" role="list" aria-label="Technologies">
+                                <li class="tech-tag">ESP8266</li>
+                                <li class="tech-tag">PIR / LDR</li>
+                                <li class="tech-tag">GSM 900A</li>
+                                <li class="tech-tag">Neo-6M GPS</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Project 5 -->
+                    <article class="project-card" aria-label="Smart Visitor Safety Band">
+                        <div class="project-image-wrap">
+                            <img src="smart_band.png" alt="Smart visitor safety wristband"
+                                 class="project-image" width="600" height="380" loading="lazy">
+                            <div class="project-overlay">
+                                <button class="btn btn-sm btn-white open-modal" data-modal="modal-smartband" aria-label="View safety band details">View Details</button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-badges">
+                                <span class="badge badge-iot">IoT / Safety</span>
+                            </div>
+                            <h3 class="project-title">Smart Visitor Safety Band</h3>
+                            <p class="project-desc">
+                                Wearable for public venues with &gt;95% fall detection accuracy, 5 m GPS precision,
+                                and SOS reducing response time by 40%.
+                            </p>
+                            <ul class="tech-tags" role="list" aria-label="Technologies">
+                                <li class="tech-tag">ESP32</li>
+                                <li class="tech-tag">MPU-6050</li>
+                                <li class="tech-tag">Neo-6M GPS</li>
+                                <li class="tech-tag">IoT</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Project 6 -->
+                    <article class="project-card" aria-label="Real-Time Power Consumption Calculator">
+                        <div class="project-image-wrap">
+                            <img src="Blink_counter.jpeg" alt="Non-invasive power meter reader device"
+                                 class="project-image" width="600" height="380" loading="lazy">
+                            <div class="project-overlay">
+                                <button class="btn btn-sm btn-white open-modal" data-modal="modal-powercalc" aria-label="View power calculator details">View Details</button>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-badges">
+                                <span class="badge badge-embedded">Embedded Systems</span>
+                            </div>
+                            <h3 class="project-title">Real-Time Power Consumption Calculator</h3>
+                            <p class="project-desc">
+                                Non-invasive optical meter reader using LDR on ATmega328P with &gt;99% accuracy.
+                                7-segment display with adjustable tariff via potentiometer.
+                            </p>
+                            <ul class="tech-tags" role="list" aria-label="Technologies">
+                                <li class="tech-tag">ATmega328P</li>
+                                <li class="tech-tag">LDR</li>
+                                <li class="tech-tag">C++</li>
+                                <li class="tech-tag">Electronics</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ─────────────────────────────────────
+             ACHIEVEMENTS
+        ───────────────────────────────────── -->
+        <section id="achievements" class="section" aria-label="Achievements and Awards">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-label">05 · Recognition</span>
+                    <h2 class="section-title">Achievements</h2>
+                </header>
+
+                <div class="achievements-grid">
+                    <div class="achievement-card achievement-gold">
+                        <div class="achievement-icon" aria-hidden="true">🏆</div>
+                        <h3 class="achievement-title">Winner</h3>
+                        <p class="achievement-event">Smart Gujarat Hackathon</p>
+                        <p class="achievement-detail">1st Place — AI Smart Street Light</p>
+                    </div>
+
+                    <div class="achievement-card achievement-gold">
+                        <div class="achievement-icon" aria-hidden="true">🥇</div>
+                        <h3 class="achievement-title">Winner</h3>
+                        <p class="achievement-event">Hack The Spring — GEC</p>
+                        <p class="achievement-detail">1st Place — IoT Innovation</p>
+                    </div>
+
+                    <div class="achievement-card achievement-silver">
+                        <div class="achievement-icon" aria-hidden="true">🥈</div>
+                        <h3 class="achievement-title">2nd Place</h3>
+                        <p class="achievement-event">Smart India Hackathon 2024</p>
+                        <p class="achievement-detail">Internal Round — Fall Prevention Wearable</p>
+                    </div>
+
+                    <div class="achievement-card">
+                        <div class="achievement-icon" aria-hidden="true">📜</div>
+                        <h3 class="achievement-title">Internship Certificate</h3>
+                        <p class="achievement-event">The Elite Pro</p>
+                        <p class="achievement-detail">Edge AI on NVIDIA Jetson Nano</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ─────────────────────────────────────
+             CONTACT
+        ───────────────────────────────────── -->
+        <section id="contact" class="section section-alt" aria-label="Contact Me">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-label">06 · Contact</span>
+                    <h2 class="section-title">Let's Work Together</h2>
+                    <p class="section-subtitle">
+                        Open to internships, full-time roles, research collaborations, and interesting projects in AI,
+                        embedded systems, and edge computing.
+                    </p>
+                </header>
+
+                <div class="contact-grid">
+                    <!-- Contact info -->
+                    <div class="contact-info">
+                        <div class="contact-detail">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <div>
+                                <div class="contact-detail-label">Email</div>
+                                <a href="mailto:tandelmanan133@gmail.com" class="contact-detail-value">
+                                    tandelmanan133@gmail.com
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            </div>
+                            <div>
+                                <div class="contact-detail-label">LinkedIn</div>
+                                <a href="https://www.linkedin.com/in/manan1010/" target="_blank" rel="noopener noreferrer" class="contact-detail-value">
+                                    /manan1010
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail">
+                            <div class="contact-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <div class="contact-detail-label">Location</div>
+                                <span class="contact-detail-value">Ahmedabad, Gujarat, India</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-availability">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            Currently available for new opportunities
+                        </div>
+                    </div>
+
+                    <!-- Contact Form — FormSubmit AJAX endpoint (no backend, no account needed) -->
+                    <!-- NOTE: FormSubmit will email tandelmanan133@gmail.com an activation link  -->
+                    <!-- on the very FIRST submission. Click it immediately to start receiving    -->
+                    <!-- messages. All subsequent submissions deliver without any extra steps.     -->
+                    <form id="contact-form" class="contact-form"
+                          action="https://formsubmit.co/ajax/tandelmanan133@gmail.com"
+                          method="POST"
+                          novalidate>
+
+                        <!-- Honeypot — bots fill this; humans leave it blank -->
+                        <!-- Inline style is intentional: CSS classes may be toggled by JS -->
+                        <input type="text" name="_honey"
+                               style="position:absolute;left:-9999px;opacity:0;pointer-events:none;"
+                               tabindex="-1" aria-hidden="true" autocomplete="off">
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="f-name" class="form-label">Full Name <span aria-label="required">*</span></label>
+                                <input type="text" id="f-name" name="name"
+                                       class="form-input" placeholder="Jane Smith"
+                                       required autocomplete="name">
+                            </div>
+                            <div class="form-group">
+                                <label for="f-email" class="form-label">Email <span aria-label="required">*</span></label>
+                                <input type="email" id="f-email" name="email"
+                                       class="form-input" placeholder="jane@nvidia.com"
+                                       required autocomplete="email">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="f-company" class="form-label">Company / Organisation</label>
+                            <input type="text" id="f-company" name="company"
+                                   class="form-input" placeholder="NVIDIA, Qualcomm, Apple…">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="f-message" class="form-label">Message <span aria-label="required">*</span></label>
+                            <textarea id="f-message" name="message"
+                                      class="form-input form-textarea" rows="5"
+                                      placeholder="Hi Manan, I'd like to discuss…" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-lg btn-full" id="submit-btn">
+                            <span class="btn-label">Send Message</span>
+                            <svg class="btn-icon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                        </button>
+                        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ═══════════════════════════════════════════
+         FOOTER
+    ═══════════════════════════════════════════ -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <a href="#hero" class="footer-logo" aria-label="Back to top">MT</a>
+                    <p class="footer-tagline">Building intelligent hardware at the edge.</p>
+                </div>
+
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+
+                <div class="footer-social">
+                    <a href="mailto:tandelmanan133@gmail.com" aria-label="Email">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    </a>
+                    <a href="https://www.linkedin.com/in/manan1010/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                    </a>
+                    <a href="https://www.instagram.com/ldce_prakalpa/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Manan Tandel. Designed &amp; built with precision.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════════════════════════════
+         PROJECT MODALS (HTML <dialog> element)
+    ═══════════════════════════════════════════ -->
+
+    <!-- Modal: YOLOv8 Street Light -->
+    <dialog id="modal-yolo" class="modal" aria-label="AI Smart Street Light — project details">
+        <div class="modal-inner">
+            <button class="modal-close" aria-label="Close dialog">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+
+            <div class="modal-badges">
+                <span class="badge badge-ai">Computer Vision</span>
+                <span class="badge badge-win">🏆 Hackathon Winner</span>
+            </div>
+            <h2 class="modal-title">AI-Powered Smart Street Light with YOLOv8</h2>
+
+            <div class="modal-gallery">
+                <img src="manan6.jpeg"  alt="YOLOv8 street light demo" width="800" height="450" loading="lazy">
+                <img src="ss2.png"      alt="Detection output visualisation" width="800" height="450" loading="lazy">
+                <img src="ss1.png"      alt="System overview" width="800" height="450" loading="lazy">
+            </div>
+
+            <div class="modal-body">
+                <p>A significant leap from sensor-based systems to a fully AI-driven platform for smart street lighting.
+                   Responsible for the complete computer vision pipeline: data pipeline, model fine-tuning, tracking,
+                   anomaly detection, and embedded integration.</p>
+
+                <div class="modal-cols">
+                    <div>
+                        <h4>AI/ML Pipeline</h4>
+                        <ul>
+                            <li><strong>Real-time vision:</strong> 720p @ 30 FPS on M1 GPU — ~20 ms/frame</li>
+                            <li><strong>YOLOv8-Nano + DeepSORT:</strong> fine-tuned for vehicle detection and tracking</li>
+                            <li><strong>Speed estimation:</strong> 4-point homography; collision detection &gt; 6 m/s²</li>
+                            <li><strong>JSON serial protocol:</strong> bridges host AI to Arduino for event-driven control</li>
+                        </ul>
+                        <h4>Team</h4>
+                        <ul>
+                            <li>Manan Tandel — AI/ML Development</li>
+                            <li>Karan Prajapati — System Architecture</li>
+                            <li>Henil Patel — Hardware Build</li>
+                            <li>Ayush Tarsadiya — Hardware Support</li>
+                            <li>Sahil Vadera — Research &amp; Presentation</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Tech Stack</h4>
+                        <ul class="tech-tags modal-tags" role="list">
+                            <li class="tech-tag">YOLOv8-Nano</li>
+                            <li class="tech-tag">DeepSORT</li>
+                            <li class="tech-tag">Python</li>
+                            <li class="tech-tag">OpenCV</li>
+                            <li class="tech-tag">Arduino</li>
+                            <li class="tech-tag">macOS M1</li>
+                            <li class="tech-tag">JSON Serial</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="modal-actions">
+                    <a href="https://www.linkedin.com/posts/manan1010_ai-machinelearning-smartcities-activity-7325570854711443456-6nXO?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD_qOxkBS67Q9b54jtJ-hxB97DuCIUrSJ5A"
+                       target="_blank" rel="noopener noreferrer" class="btn btn-primary">View on LinkedIn</a>
+                    <a href="https://youtu.be/eUqDdE25pxg?feature=shared"
+                       target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Watch Demo</a>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Modal: Internship -->
+    <dialog id="modal-internship" class="modal" aria-label="Edge AI Internship — project details">
+        <div class="modal-inner">
+            <button class="modal-close" aria-label="Close dialog">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+
+            <div class="modal-badges">
+                <span class="badge badge-edge">Edge AI</span>
+                <span class="badge">₹10,000 Stipend</span>
+            </div>
+            <h2 class="modal-title">Edge AI Internship — TheElitePro</h2>
+
+            <div class="modal-gallery">
+                <img src="1746880614332.jpeg" alt="Jetson Nano setup at TheElitePro" width="800" height="450" loading="lazy">
+            </div>
+
+            <div class="modal-body">
+                <p>A pivotal one-month internship diving deep into edge AI deployment.
+                   Project: <em>Real-Time Object Detection and Face Swapping on an NVIDIA Jetson Nano using the DeepStream SDK.</em></p>
+
+                <div class="modal-cols">
+                    <div>
+                        <h4>Key Accomplishments</h4>
+                        <ul>
+                            <li><strong>Complete DeepStream pipeline:</strong> live RTSP stream ingestion and processing on Jetson</li>
+                            <li><strong>Multi-stage AI:</strong> YOLOv8 detection + tracker + ReSwapper for live face swapping</li>
+                            <li><strong>Precision optimisation:</strong> FP32 → FP16 → INT8 + DLA accelerators for lowest latency</li>
+                            <li><strong>Result:</strong> 40% faster inference at 92% accuracy</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Tech Stack</h4>
+                        <ul class="tech-tags modal-tags" role="list">
+                            <li class="tech-tag">NVIDIA Jetson Nano</li>
+                            <li class="tech-tag">TensorRT</li>
+                            <li class="tech-tag">DeepStream SDK</li>
+                            <li class="tech-tag">YOLOv4 / YOLOv8</li>
+                            <li class="tech-tag">FP16 / INT8</li>
+                            <li class="tech-tag">DLA</li>
+                            <li class="tech-tag">RTSP</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="modal-actions">
+                    <a href="https://www.linkedin.com/posts/manan1010_electricalengineering-ldce-aionedge-activity-7326948354477723649-pOG-?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD_qOxkBS67Q9b54jtJ-hxB97DuCIUrSJ5A"
+                       target="_blank" rel="noopener noreferrer" class="btn btn-primary">View on LinkedIn</a>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Modal: AI Wearable -->
+    <dialog id="modal-wearable" class="modal" aria-label="AI Fall Prevention Wearable — project details">
+        <div class="modal-inner">
+            <button class="modal-close" aria-label="Close dialog">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+
+            <div class="modal-badges">
+                <span class="badge badge-ai">AI / ML</span>
+                <span class="badge badge-win">2nd Place — Smart India Hackathon</span>
+            </div>
+            <h2 class="modal-title">AI-Powered Wearable for Elderly Fall Prevention</h2>
+
+            <div class="modal-gallery">
+                <img src="1731617360285.jpeg" alt="AI wearable prototype" width="800" height="450" loading="lazy">
+                <img src="1731617360042.jpeg"  alt="Wearable hardware detail" width="800" height="450" loading="lazy">
+            </div>
+
+            <div class="modal-body">
+                <p>Advanced AI wearable designed to predict and prevent falls in the elderly — a proactive approach to reduce
+                   fall-related injuries. Secured 2nd position in the Smart India Hackathon 2024 internal round.</p>
+
+                <div class="modal-cols">
+                    <div>
+                        <h4>Technical Achievements</h4>
+                        <ul>
+                            <li><strong>Dataset:</strong> 100,000+ rows of 3-axis gyroscope and accelerometer data</li>
+                            <li><strong>LSTM-CNN model:</strong> 97.8% fall detection accuracy (best among 5 models tested)</li>
+                            <li><strong>Prototype evolution:</strong> breadboard PoC → robust FR4 veroboard with IMU, GSM, nRF2401</li>
+                            <li><strong>Flutter app:</strong> cross-platform real-time monitoring and SOS alerting</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Tech Stack</h4>
+                        <ul class="tech-tags modal-tags" role="list">
+                            <li class="tech-tag">Python</li>
+                            <li class="tech-tag">LSTM-CNN</li>
+                            <li class="tech-tag">ARIMA / SARIMA</li>
+                            <li class="tech-tag">MPU-6050</li>
+                            <li class="tech-tag">SIM800L GSM</li>
+                            <li class="tech-tag">ESP32</li>
+                            <li class="tech-tag">Flutter / Dart</li>
+                            <li class="tech-tag">C++</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Modal: IoT Street Light -->
+    <dialog id="modal-streetlight" class="modal" aria-label="IoT Smart Street Light — project details">
+        <div class="modal-inner">
+            <button class="modal-close" aria-label="Close dialog">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+
+            <div class="modal-badges">
+                <span class="badge badge-iot">Smart City / IoT</span>
+            </div>
+            <h2 class="modal-title">IoT-Enabled Smart Street Light Module</h2>
+
+            <div class="modal-gallery">
+                <img src="STREET.jpg"   alt="Smart street light module" width="800" height="450" loading="lazy">
+                <img src="manan3.jpeg"  alt="Hardware demonstration" width="800" height="450" loading="lazy">
+                <img src="manan4.jpeg"  alt="Project presentation" width="800" height="450" loading="lazy">
+            </div>
+
+            <div class="modal-body">
+                <p>Modular, retrofittable IoT system designed to transform conventional streetlights into intelligent,
+                   energy-efficient smart city infrastructure — a foundation for smart city deployments.</p>
+
+                <div class="modal-cols">
+                    <div>
+                        <h4>Core Features</h4>
+                        <ul>
+                            <li><strong>Adaptive illumination:</strong> motion-based control, up to 60% energy saved</li>
+                            <li><strong>Emergency alerts:</strong> GPS-tagged SMS within 5 seconds of SOS button press</li>
+                            <li><strong>Predictive maintenance:</strong> automated fault alerts reduce downtime by 75%+</li>
+                            <li><strong>Future roadmap:</strong> designed to support AI cameras and 5G integration</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Tech Stack</h4>
+                        <ul class="tech-tags modal-tags" role="list">
+                            <li class="tech-tag">NodeMCU ESP8266</li>
+                            <li class="tech-tag">PIR Sensor</li>
+                            <li class="tech-tag">LDR</li>
+                            <li class="tech-tag">GSM 900A</li>
+                            <li class="tech-tag">Neo-6M GPS</li>
+                            <li class="tech-tag">C++</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Modal: Smart Band -->
+    <dialog id="modal-smartband" class="modal" aria-label="Smart Visitor Safety Band — project details">
+        <div class="modal-inner">
+            <button class="modal-close" aria-label="Close dialog">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+
+            <div class="modal-badges">
+                <span class="badge badge-iot">IoT / Safety</span>
+            </div>
+            <h2 class="modal-title">Smart Band for Visitor Safety &amp; Emergency Response</h2>
+
+            <div class="modal-gallery">
+                <img src="smart_band.png" alt="Smart visitor safety wristband" width="800" height="450" loading="lazy">
+            </div>
+
+            <div class="modal-body">
+                <p>Designed for public venues like Kankaria Lake. Provides a comprehensive safety net for visitors —
+                   especially the elderly and children — through tracking, fall detection, and manual SOS alerts.</p>
+
+                <div class="modal-cols">
+                    <div>
+                        <h4>Core Features</h4>
+                        <ul>
+                            <li><strong>Fall detection:</strong> MPU-6050 with &gt;95% accuracy, auto-alerts control centre</li>
+                            <li><strong>GPS tracking:</strong> real-time location within 5 m precision</li>
+                            <li><strong>SOS button:</strong> one-press manual alert reduces response time by ~40%</li>
+                            <li><strong>Dashboard:</strong> centralised venue monitoring and emergency coordination</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Tech Stack</h4>
+                        <ul class="tech-tags modal-tags" role="list">
+                            <li class="tech-tag">ESP32 / NodeMCU</li>
+                            <li class="tech-tag">MPU-6050</li>
+                            <li class="tech-tag">Neo-6M GPS</li>
+                            <li class="tech-tag">C++</li>
+                            <li class="tech-tag">IoT</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Modal: Power Calculator -->
+    <dialog id="modal-powercalc" class="modal" aria-label="Power Consumption Calculator — project details">
+        <div class="modal-inner">
+            <button class="modal-close" aria-label="Close dialog">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+
+            <div class="modal-badges">
+                <span class="badge badge-embedded">Embedded Systems</span>
+            </div>
+            <h2 class="modal-title">Real-Time Power Consumption &amp; Cost Calculator</h2>
+
+            <div class="modal-gallery">
+                <img src="Blink_counter.jpeg" alt="Non-invasive power meter reader device" width="800" height="450" loading="lazy">
+            </div>
+
+            <div class="modal-body">
+                <p>Non-invasive, cost-effective device for monitoring household electricity consumption by optically reading
+                   the LED blink rate on a standard utility meter. Provides instant, actionable energy usage data.</p>
+
+                <div class="modal-cols">
+                    <div>
+                        <h4>Key Features</h4>
+                        <ul>
+                            <li><strong>High-accuracy sensing:</strong> LDR optical pulse detection &gt;99% accuracy (1000 blinks/kWh)</li>
+                            <li><strong>Real-time display:</strong> 4-digit 7-segment showing kWh and estimated cost</li>
+                            <li><strong>Adjustable tariff:</strong> potentiometer for ₹3–₹15/unit</li>
+                            <li><strong>Energy savings:</strong> enables 10–20% monthly bill reduction through awareness</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Tech Stack</h4>
+                        <ul class="tech-tags modal-tags" role="list">
+                            <li class="tech-tag">ATmega328P</li>
+                            <li class="tech-tag">LDR Sensor</li>
+                            <li class="tech-tag">7-Segment Display</li>
+                            <li class="tech-tag">C++</li>
+                            <li class="tech-tag">Electronics</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+    <script src="script.js" defer></script>
+</body>
+</html>
